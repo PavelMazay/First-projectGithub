@@ -1,0 +1,24 @@
+# Built application files
+*.apk
+*.aar
+*.ap_
+*.aab
+
+# Gradle
+.gradle/
+.gradle-local/
+build/
+
+# Local configuration (machine-specific paths)
+local.properties
+
+# Android Studio / IntelliJ
+*.iml
+.idea/
+
+# Cursor (local settings)
+.cursor/
+
+# OS
+.DS_Store
+Thumbs.db
