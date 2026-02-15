@@ -1,4 +1,642 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name">Мини-игры</string>
+    <string name="back">←</string>
+
+    <!-- Главный экран -->
+    <string name="home_title">Мини-игры</string>
+    <string name="banner_placeholder">Место под баннер Яндекс.Рекламы</string>
+    <string name="game_find_difference_title">Найди отличия</string>
+    <string name="game_find_difference_description">Найди отличающийся элемент среди одинаковых</string>
+    <string name="game_quiz_title">Викторина</string>
+    <string name="game_quiz_description">Ответь на 15 вопросов</string>
+    <string name="game_emoji_title">Угадай по эмодзи</string>
+    <string name="game_emoji_description">Угадай слово по комбинации эмодзи</string>
+
+    <!-- Эмодзи-игра: варианты ответов -->
+    <string-array name="emoji_task_1_options">
+        <item>два яблока</item>
+        <item>яблоки</item>
+        <item>яблоко</item>
+        <item>фрукты</item>
+    </string-array>
+    <string-array name="emoji_task_2_options">
+        <item>собаки</item>
+        <item>две собаки</item>
+        <item>пёс</item>
+        <item>животные</item>
+    </string-array>
+    <string-array name="emoji_task_3_options">
+        <item>погода</item>
+        <item>дождь и солнце</item>
+        <item>природа</item>
+        <item>день</item>
+    </string-array>
+    <string-array name="emoji_task_4_options">
+        <item>любовь</item>
+        <item>сердце</item>
+        <item>чувства</item>
+        <item>разбитое сердце</item>
+    </string-array>
+    <string-array name="emoji_task_5_options">
+        <item>телефон и компьютер</item>
+        <item>гаджеты</item>
+        <item>техника</item>
+        <item>электроника</item>
+    </string-array>
+    <string-array name="emoji_task_6_options">
+        <item>еда</item>
+        <item>фастфуд</item>
+        <item>пицца и картошка</item>
+        <item>обед</item>
+    </string-array>
+    <string-array name="emoji_task_7_options">
+        <item>мячи</item>
+        <item>спорт</item>
+        <item>игры</item>
+        <item>футбол и баскетбол</item>
+    </string-array>
+    <string-array name="emoji_task_8_options">
+        <item>торт</item>
+        <item>день рождения</item>
+        <item>праздник</item>
+        <item>свечи</item>
+    </string-array>
+    <string-array name="emoji_task_9_options">
+        <item>машина</item>
+        <item>дорога</item>
+        <item>путешествие</item>
+        <item>поездка</item>
+    </string-array>
+    <string-array name="emoji_task_10_options">
+        <item>книги</item>
+        <item>учёба</item>
+        <item>школа</item>
+        <item>урок</item>
+    </string-array>
+    <string-array name="emoji_task_11_options">
+        <item>ноты</item>
+        <item>музыка</item>
+        <item>гитара</item>
+        <item>концерт</item>
+    </string-array>
+    <string-array name="emoji_task_12_options">
+        <item>луна</item>
+        <item>ночь</item>
+        <item>звёзды</item>
+        <item>небо</item>
+    </string-array>
+    <string-array name="emoji_task_13_options">
+        <item>дом</item>
+        <item>семья</item>
+        <item>родители</item>
+        <item>дети</item>
+    </string-array>
+    <string-array name="emoji_task_14_options">
+        <item>кофе</item>
+        <item>перекус</item>
+        <item>пончик</item>
+        <item>завтрак</item>
+    </string-array>
+    <string-array name="emoji_task_15_options">
+        <item>кино</item>
+        <item>фильм</item>
+        <item>попкорн</item>
+        <item>развлечение</item>
+    </string-array>
+    <string-array name="emoji_task_16_options">
+        <item>пляж</item>
+        <item>отпуск</item>
+        <item>солнце</item>
+        <item>отдых</item>
+    </string-array>
+    <string-array name="emoji_task_17_options">
+        <item>ёлка</item>
+        <item>Новый год</item>
+        <item>подарок</item>
+        <item>праздник</item>
+    </string-array>
+    <string-array name="emoji_task_18_options">
+        <item>кошка</item>
+        <item>кот и рыба</item>
+        <item>питомец</item>
+        <item>животное</item>
+    </string-array>
+    <string-array name="emoji_task_19_options">
+        <item>цветок</item>
+        <item>весна</item>
+        <item>бабочка</item>
+        <item>сад</item>
+    </string-array>
+    <string-array name="emoji_task_20_options">
+        <item>ракета</item>
+        <item>космос</item>
+        <item>луна</item>
+        <item>полёт</item>
+    </string-array>
+    <string-array name="emoji_task_21_options">
+        <item>деньги</item>
+        <item>покупки</item>
+        <item>магазин</item>
+        <item>тележка</item>
+    </string-array>
+    <string-array name="emoji_task_22_options">
+        <item>консоль</item>
+        <item>видеоигры</item>
+        <item>игра</item>
+        <item>досуг</item>
+    </string-array>
+    <string-array name="emoji_task_23_options">
+        <item>дождь</item>
+        <item>зонт</item>
+        <item>погода</item>
+        <item>лужа</item>
+    </string-array>
+    <string-array name="emoji_task_24_options">
+        <item>яичница</item>
+        <item>завтрак</item>
+        <item>бекон</item>
+        <item>еда</item>
+    </string-array>
+    <string-array name="emoji_task_25_options">
+        <item>фото</item>
+        <item>рассвет</item>
+        <item>камера</item>
+        <item>пейзаж</item>
+    </string-array>
+    <string-array name="emoji_task_26_options">
+        <item>театр</item>
+        <item>цирк</item>
+        <item>маски</item>
+        <item>представление</item>
+    </string-array>
+    <string-array name="emoji_task_27_options">
+        <item>бег</item>
+        <item>финиш</item>
+        <item>спорт</item>
+        <item>марафон</item>
+    </string-array>
+    <string-array name="emoji_task_28_options">
+        <item>краски</item>
+        <item>рамка</item>
+        <item>искусство</item>
+        <item>картина</item>
+    </string-array>
+    <string-array name="emoji_task_29_options">
+        <item>медведь</item>
+        <item>мёд</item>
+        <item>лес</item>
+        <item>берлога</item>
+    </string-array>
+    <string-array name="emoji_task_30_options">
+        <item>волны</item>
+        <item>серфинг</item>
+        <item>океан</item>
+        <item>доска</item>
+    </string-array>
+    <string-array name="emoji_task_31_options">
+        <item>пение</item>
+        <item>микрофон</item>
+        <item>музыка</item>
+        <item>наушники</item>
+    </string-array>
+    <string-array name="emoji_task_32_options">
+        <item>чемодан</item>
+        <item>путешествие</item>
+        <item>самолёт</item>
+        <item>отпуск</item>
+    </string-array>
+    <string-array name="emoji_task_33_options">
+        <item>разговор</item>
+        <item>телефон</item>
+        <item>звонок</item>
+        <item>чат</item>
+    </string-array>
+    <string-array name="emoji_task_34_options">
+        <item>салат</item>
+        <item>напиток</item>
+        <item>обед</item>
+        <item>еда</item>
+    </string-array>
+    <string-array name="emoji_task_35_options">
+        <item>пчела</item>
+        <item>цветок</item>
+        <item>улей</item>
+        <item>мёд</item>
+    </string-array>
+    <string-array name="emoji_task_36_options">
+        <item>молния</item>
+        <item>идея</item>
+        <item>лампочка</item>
+        <item>озарение</item>
+    </string-array>
+    <string-array name="emoji_task_37_options">
+        <item>спортзал</item>
+        <item>тренажёр</item>
+        <item>мышцы</item>
+        <item>тренировка</item>
+    </string-array>
+    <string-array name="emoji_task_38_options">
+        <item>торт</item>
+        <item>праздник</item>
+        <item>шарик</item>
+        <item>день рождения</item>
+    </string-array>
+    <string-array name="emoji_task_39_options">
+        <item>лето</item>
+        <item>подсолнух</item>
+        <item>пчела</item>
+        <item>солнце</item>
+    </string-array>
+    <string-array name="emoji_task_40_options">
+        <item>листва</item>
+        <item>осень</item>
+        <item>индейка</item>
+        <item>урожай</item>
+    </string-array>
+    <string-array name="emoji_task_41_options">
+        <item>зима</item>
+        <item>снег</item>
+        <item>лыжи</item>
+        <item>холод</item>
+    </string-array>
+    <string-array name="emoji_task_42_options">
+        <item>лягушка</item>
+        <item>трава</item>
+        <item>болото</item>
+        <item>квакша</item>
+    </string-array>
+    <string-array name="emoji_task_43_options">
+        <item>лиса</item>
+        <item>виноград</item>
+        <item>лес</item>
+        <item>сказка</item>
+    </string-array>
+    <string-array name="emoji_task_44_options">
+        <item>кит</item>
+        <item>океан</item>
+        <item>волна</item>
+        <item>море</item>
+    </string-array>
+    <string-array name="emoji_task_45_options">
+        <item>лев</item>
+        <item>корона</item>
+        <item>царь</item>
+        <item>саванна</item>
+    </string-array>
+    <string-array name="emoji_task_46_options">
+        <item>слон</item>
+        <item>пальма</item>
+        <item>Африка</item>
+        <item>хобот</item>
+    </string-array>
+    <string-array name="emoji_task_47_options">
+        <item>пингвин</item>
+        <item>снег</item>
+        <item>Антарктида</item>
+        <item>птица</item>
+    </string-array>
+    <string-array name="emoji_task_48_options">
+        <item>сова</item>
+        <item>луна</item>
+        <item>ночь</item>
+        <item>мудрость</item>
+    </string-array>
+    <string-array name="emoji_task_49_options">
+        <item>яблоко</item>
+        <item>книга</item>
+        <item>учитель</item>
+        <item>школа</item>
+    </string-array>
+    <string-array name="emoji_task_50_options">
+        <item>наука</item>
+        <item>опыт</item>
+        <item>лаборатория</item>
+        <item>пробирка</item>
+    </string-array>
+    <string-array name="emoji_task_51_options">
+        <item>ручка</item>
+        <item>письмо</item>
+        <item>заметки</item>
+        <item>дневник</item>
+    </string-array>
+    <string-array name="emoji_task_52_options">
+        <item>карта</item>
+        <item>компас</item>
+        <item>навигация</item>
+        <item>путь</item>
+    </string-array>
+    <string-array name="emoji_task_53_options">
+        <item>ваза</item>
+        <item>музей</item>
+        <item>древность</item>
+        <item>история</item>
+    </string-array>
+    <string-array name="emoji_task_54_options">
+        <item>парк развлечений</item>
+        <item>карусель</item>
+        <item>горки</item>
+        <item>аттракцион</item>
+    </string-array>
+    <string-array name="emoji_task_55_options">
+        <item>попкорн</item>
+        <item>сериал</item>
+        <item>телевизор</item>
+        <item>кино</item>
+    </string-array>
+    <string-array name="emoji_task_56_options">
+        <item>подкаст</item>
+        <item>наушники</item>
+        <item>музыка</item>
+        <item>аудио</item>
+    </string-array>
+    <string-array name="emoji_task_57_options">
+        <item>телефон</item>
+        <item>мессенджер</item>
+        <item>сообщение</item>
+        <item>чат</item>
+    </string-array>
+    <string-array name="emoji_task_58_options">
+        <item>работа</item>
+        <item>компьютер</item>
+        <item>клавиатура</item>
+        <item>офис</item>
+    </string-array>
+    <string-array name="emoji_task_59_options">
+        <item>диван</item>
+        <item>отдых</item>
+        <item>телевизор</item>
+        <item>дом</item>
+    </string-array>
+    <string-array name="emoji_task_60_options">
+        <item>ванная</item>
+        <item>душ</item>
+        <item>ванна</item>
+        <item>гигиена</item>
+    </string-array>
+    <string-array name="emoji_task_61_options">
+        <item>кровать</item>
+        <item>сон</item>
+        <item>отдых</item>
+        <item>ночь</item>
+    </string-array>
+    <string-array name="emoji_task_62_options">
+        <item>утро</item>
+        <item>яичница</item>
+        <item>кофе</item>
+        <item>завтрак</item>
+    </string-array>
+    <string-array name="emoji_task_63_options">
+        <item>ночь</item>
+        <item>полночь</item>
+        <item>сова</item>
+        <item>темнота</item>
+    </string-array>
+    <string-array name="emoji_task_64_options">
+        <item>ланч</item>
+        <item>сэндвич</item>
+        <item>яблоко</item>
+        <item>перекус</item>
+    </string-array>
+    <string-array name="emoji_task_65_options">
+        <item>тарелка</item>
+        <item>ужин</item>
+        <item>свеча</item>
+        <item>ресторан</item>
+    </string-array>
+    <string-array name="emoji_task_66_options">
+        <item>сюрприз</item>
+        <item>подарок</item>
+        <item>праздник</item>
+        <item>радость</item>
+    </string-array>
+    <string-array name="emoji_task_67_options">
+        <item>кольцо</item>
+        <item>свадьба</item>
+        <item>церковь</item>
+        <item>брак</item>
+    </string-array>
+    <string-array name="emoji_task_68_options">
+        <item>выпускной</item>
+        <item>шапка</item>
+        <item>праздник</item>
+        <item>университет</item>
+    </string-array>
+    <string-array name="emoji_task_69_options">
+        <item>больница</item>
+        <item>лекарство</item>
+        <item>врач</item>
+        <item>лечение</item>
+    </string-array>
+    <string-array name="emoji_task_70_options">
+        <item>скорая</item>
+        <item>машина</item>
+        <item>сирена</item>
+        <item>помощь</item>
+    </string-array>
+    <string-array name="emoji_task_71_options">
+        <item>машина</item>
+        <item>пожарные</item>
+        <item>огонь</item>
+        <item>спасение</item>
+    </string-array>
+    <string-array name="emoji_task_72_options">
+        <item>полиция</item>
+        <item>полицейский</item>
+        <item>машина</item>
+        <item>порядок</item>
+    </string-array>
+    <string-array name="emoji_task_73_options">
+        <item>космонавт</item>
+        <item>космос</item>
+        <item>НЛО</item>
+        <item>ракета</item>
+    </string-array>
+    <string-array name="emoji_task_74_options">
+        <item>повара</item>
+        <item>кухня</item>
+        <item>еда</item>
+        <item>ресторан</item>
+    </string-array>
+    <string-array name="emoji_task_75_options">
+        <item>кино</item>
+        <item>режиссёр</item>
+        <item>камера</item>
+        <item>съёмки</item>
+    </string-array>
+    <string-array name="emoji_task_76_options">
+        <item>новости</item>
+        <item>газета</item>
+        <item>телефон</item>
+        <item>информация</item>
+    </string-array>
+    <string-array name="emoji_task_77_options">
+        <item>замок</item>
+        <item>ключ</item>
+        <item>безопасность</item>
+        <item>дверь</item>
+    </string-array>
+    <string-array name="emoji_task_78_options">
+        <item>будильник</item>
+        <item>часы</item>
+        <item>колокольчик</item>
+        <item>пробуждение</item>
+    </string-array>
+    <string-array name="emoji_task_79_options">
+        <item>мишка</item>
+        <item>детская</item>
+        <item>кровать</item>
+        <item>ребёнок</item>
+    </string-array>
+    <string-array name="emoji_task_80_options">
+        <item>радуга</item>
+        <item>солнце</item>
+        <item>небо</item>
+        <item>погода</item>
+    </string-array>
+    <string-array name="emoji_task_81_options">
+        <item>торнадо</item>
+        <item>ураган</item>
+        <item>дом</item>
+        <item>шторм</item>
+    </string-array>
+    <string-array name="emoji_task_82_options">
+        <item>вулкан</item>
+        <item>лава</item>
+        <item>огонь</item>
+        <item>извержение</item>
+    </string-array>
+    <string-array name="emoji_task_83_options">
+        <item>вершина</item>
+        <item>горы</item>
+        <item>скала</item>
+        <item>альпинизм</item>
+    </string-array>
+    <string-array name="emoji_task_84_options">
+        <item>пустыня</item>
+        <item>верблюд</item>
+        <item>песок</item>
+        <item>оазис</item>
+    </string-array>
+    <string-array name="emoji_task_85_options">
+        <item>осьминог</item>
+        <item>море</item>
+        <item>кальмар</item>
+        <item>океан</item>
+    </string-array>
+    <string-array name="emoji_task_86_options">
+        <item>аквариум</item>
+        <item>рыбка</item>
+        <item>рыба</item>
+        <item>водоём</item>
+    </string-array>
+    <string-array name="emoji_task_87_options">
+        <item>краб</item>
+        <item>пляж</item>
+        <item>море</item>
+        <item>песок</item>
+    </string-array>
+    <string-array name="emoji_task_88_options">
+        <item>лобстер</item>
+        <item>тарелка</item>
+        <item>морепродукты</item>
+        <item>ресторан</item>
+    </string-array>
+    <string-array name="emoji_task_89_options">
+        <item>рыба</item>
+        <item>суши</item>
+        <item>палочки</item>
+        <item>Япония</item>
+    </string-array>
+    <string-array name="emoji_task_90_options">
+        <item>лапша</item>
+        <item>коробка</item>
+        <item>еда</item>
+        <item>Азия</item>
+    </string-array>
+    <string-array name="emoji_task_91_options">
+        <item>пельмени</item>
+        <item>вареники</item>
+        <item>суп</item>
+        <item>еда</item>
+    </string-array>
+    <string-array name="emoji_task_92_options">
+        <item>десерт</item>
+        <item>торт</item>
+        <item>пудинг</item>
+        <item>сладкое</item>
+    </string-array>
+    <string-array name="emoji_task_93_options">
+        <item>рожок</item>
+        <item>мороженое</item>
+        <item>солнце</item>
+        <item>лето</item>
+    </string-array>
+    <string-array name="emoji_task_94_options">
+        <item>кофе-брейк</item>
+        <item>пончик</item>
+        <item>кофе</item>
+        <item>перерыв</item>
+    </string-array>
+    <string-array name="emoji_task_95_options">
+        <item>круассан</item>
+        <item>выпечка</item>
+        <item>масло</item>
+        <item>завтрак</item>
+    </string-array>
+    <string-array name="emoji_task_96_options">
+        <item>вино</item>
+        <item>виноград</item>
+        <item>бокал</item>
+        <item>ресторан</item>
+    </string-array>
+    <string-array name="emoji_task_97_options">
+        <item>пиво</item>
+        <item>напитки</item>
+        <item>стакан</item>
+        <item>бар</item>
+    </string-array>
+    <string-array name="emoji_task_98_options">
+        <item>чай</item>
+        <item>боба</item>
+        <item>чашка</item>
+        <item>напиток</item>
+    </string-array>
+    <string-array name="emoji_task_99_options">
+        <item>кубик</item>
+        <item>настольная игра</item>
+        <item>карты</item>
+        <item>игра</item>
+    </string-array>
+    <string-array name="emoji_task_100_options">
+        <item>пазл</item>
+        <item>головоломка</item>
+        <item>коробка</item>
+        <item>собирать</item>
+    </string-array>
+
+    <!-- Эмодзи-игра -->
+    <string name="emoji_task_progress">Задание %1$d из %2$d</string>
+    <string name="button_next">Далее</string>
+    <string name="button_result">Результат</string>
+    <string name="result_title">Результат</string>
+    <string name="result_score">%1$d / %2$d</string>
+    <string name="button_play_again">Ещё раз</string>
+    <string name="button_home">На главную</string>
+
+    <!-- Найди отличия -->
+    <string name="find_difference_round">Раунд %1$d/%2$d</string>
+    <string name="find_difference_wrong">Неверно</string>
+    <string name="button_play_again_find_difference">Играть снова</string>
+
+    <!-- Викторина -->
+    <string name="quiz_choose_category">Выберите категорию</string>
+    <string name="quiz_question_progress">Вопрос %1$d из %2$d</string>
+    <string name="quiz_result_title">Результат — %1$s</string>
+    <string name="quiz_result_title_short">Результат</string>
+    <string name="quiz_errors_label">Ошибки:</string>
+    <string name="quiz_correct_answer">Правильный ответ: %1$s</string>
+    <string name="quiz_you_selected">Вы выбрали: %1$s</string>
+    <string name="quiz_category_school">Школьные вопросы</string>
+    <string name="quiz_category_games">Игры</string>
 </resources>

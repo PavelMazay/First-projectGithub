@@ -1,0 +1,20 @@
+Capital of Russia?	Moscow	Saint Petersburg	Kazan	Novosibirsk	0
+How many planets in the Solar System?	7	8	9	10	1
+Chemical formula of water?	CO2	H2O	O2	H2O2	1
+Which gas is most abundant in Earth's atmosphere?	Oxygen	Carbon dioxide	Nitrogen	Hydrogen	2
+In what year did humans first fly into space?	1957	1961	1969	1975	1
+Longest river in the world?	Amazon	Nile	Mississippi	Yangtze	1
+How many continents on Earth?	5	6	7	8	2
+Capital of France?	London	Berlin	Paris	Madrid	2
+Who wrote "War and Peace"?	Dostoevsky	Tolstoy	Chekhov	Pushkin	1
+How many sides does a hexagon have?	5	6	7	8	1
+Largest planet in the Solar System?	Saturn	Jupiter	Neptune	Uranus	1
+How many hours in a day?	12	24	48	36	1
+Capital of Japan?	Beijing	Seoul	Tokyo	Bangkok	2
+How many letters in the Russian alphabet?	31	32	33	34	2
+Who wrote "Romeo and Juliet"?	Dickens	Shakespeare	Byron	Goethe	1
+Highest mountain in the world?	K2	Everest	Kilimanjaro	Elbrus	1
+How many degrees in a right angle?	90	180	360	45	0
+Who wrote "Crime and Punishment"?	Tolstoy	Chekhov	Dostoevsky	Gogol	2
+Largest ocean on Earth?	Atlantic	Indian	Pacific	Arctic	2
+Capital of Germany?	Munich	Hamburg	Berlin	Frankfurt	2

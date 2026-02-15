@@ -1,0 +1,241 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Mini-jeux</string>
+    <string name="home_title">Mini-jeux</string>
+    <string name="banner_placeholder">Bannière Yandex Ads</string>
+    <string name="game_find_difference_title">Trouve les différences</string>
+    <string name="game_find_difference_description">Trouve l\'élément différent parmi les identiques</string>
+    <string name="game_quiz_title">Quiz</string>
+    <string name="game_quiz_description">Réponds à 15 questions</string>
+    <string name="game_emoji_title">Devine par emoji</string>
+    <string name="game_emoji_description">Devine le mot d\'après la combinaison d\'emojis</string>
+    <string-array name="emoji_task_1_options">
+        <item>deux pommes</item>
+        <item>pommes</item>
+        <item>pomme</item>
+        <item>fruit</item>
+    </string-array>
+    <string-array name="emoji_task_2_options">
+        <item>chiens</item>
+        <item>deux chiens</item>
+        <item>chien</item>
+        <item>animaux</item>
+    </string-array>
+    <string-array name="emoji_task_3_options">
+        <item>temps</item>
+        <item>pluie et soleil</item>
+        <item>nature</item>
+        <item>journée</item>
+    </string-array>
+    <string-array name="emoji_task_4_options">
+        <item>amour</item>
+        <item>cœur</item>
+        <item>sentiments</item>
+        <item>cœur brisé</item>
+    </string-array>
+    <string-array name="emoji_task_5_options">
+        <item>téléphone et ordinateur</item>
+        <item>gadgets</item>
+        <item>technologie</item>
+        <item>électronique</item>
+    </string-array>
+    <string-array name="emoji_task_6_options">
+        <item>nourriture</item>
+        <item>fast-food</item>
+        <item>pizza et frites</item>
+        <item>déjeuner</item>
+    </string-array>
+    <string-array name="emoji_task_7_options">
+        <item>ballons</item>
+        <item>sport</item>
+        <item>jeux</item>
+        <item>football et basket</item>
+    </string-array>
+    <string-array name="emoji_task_8_options">
+        <item>gâteau</item>
+        <item>anniversaire</item>
+        <item>fête</item>
+        <item>bougies</item>
+    </string-array>
+    <string-array name="emoji_task_9_options">
+        <item>voiture</item>
+        <item>route</item>
+        <item>voyage</item>
+        <item>trajet</item>
+    </string-array>
+    <string-array name="emoji_task_10_options">
+        <item>livres</item>
+        <item>études</item>
+        <item>école</item>
+        <item>leçon</item>
+    </string-array>
+    <string-array name="emoji_task_11_options">
+        <item>notes</item>
+        <item>musique</item>
+        <item>guitare</item>
+        <item>concert</item>
+    </string-array>
+    <string-array name="emoji_task_12_options">
+        <item>lune</item>
+        <item>nuit</item>
+        <item>étoiles</item>
+        <item>ciel</item>
+    </string-array>
+    <string-array name="emoji_task_13_options">
+        <item>maison</item>
+        <item>famille</item>
+        <item>parents</item>
+        <item>enfants</item>
+    </string-array>
+    <string-array name="emoji_task_14_options">
+        <item>café</item>
+        <item>collation</item>
+        <item>donut</item>
+        <item>petit-déjeuner</item>
+    </string-array>
+    <string-array name="emoji_task_15_options">
+        <item>cinéma</item>
+        <item>film</item>
+        <item>popcorn</item>
+        <item>divertissement</item>
+    </string-array>
+    <string-array name="emoji_task_16_options">
+        <item>plage</item>
+        <item>vacances</item>
+        <item>soleil</item>
+        <item>repos</item>
+    </string-array>
+    <string-array name="emoji_task_17_options">
+        <item>sapin</item>
+        <item>Nouvel An</item>
+        <item>cadeau</item>
+        <item>fête</item>
+    </string-array>
+    <string-array name="emoji_task_18_options">
+        <item>chat</item>
+        <item>chat et poisson</item>
+        <item>animal</item>
+        <item>bête</item>
+    </string-array>
+    <string-array name="emoji_task_19_options">
+        <item>fleur</item>
+        <item>printemps</item>
+        <item>papillon</item>
+        <item>jardin</item>
+    </string-array>
+    <string-array name="emoji_task_20_options">
+        <item>fusée</item>
+        <item>espace</item>
+        <item>lune</item>
+        <item>vol</item>
+    </string-array>
+    <string-array name="emoji_task_21_options">
+        <item>argent</item>
+        <item>shopping</item>
+        <item>magasin</item>
+        <item>caddie</item>
+    </string-array>
+    <string-array name="emoji_task_22_options">
+        <item>console</item>
+        <item>jeux vidéo</item>
+        <item>jeu</item>
+        <item>loisirs</item>
+    </string-array>
+    <string-array name="emoji_task_23_options"><item>rain</item><item>umbrella</item><item>weather</item><item>puddle</item></string-array>
+    <string-array name="emoji_task_24_options"><item>eggs</item><item>breakfast</item><item>bacon</item><item>food</item></string-array>
+    <string-array name="emoji_task_25_options"><item>photo</item><item>sunrise</item><item>camera</item><item>landscape</item></string-array>
+    <string-array name="emoji_task_26_options"><item>theatre</item><item>circus</item><item>masks</item><item>show</item></string-array>
+    <string-array name="emoji_task_27_options"><item>running</item><item>finish</item><item>sport</item><item>marathon</item></string-array>
+    <string-array name="emoji_task_28_options"><item>paint</item><item>frame</item><item>art</item><item>painting</item></string-array>
+    <string-array name="emoji_task_29_options"><item>bear</item><item>honey</item><item>forest</item><item>den</item></string-array>
+    <string-array name="emoji_task_30_options"><item>waves</item><item>surfing</item><item>ocean</item><item>board</item></string-array>
+    <string-array name="emoji_task_31_options"><item>singing</item><item>microphone</item><item>music</item><item>headphones</item></string-array>
+    <string-array name="emoji_task_32_options"><item>suitcase</item><item>travel</item><item>plane</item><item>vacation</item></string-array>
+    <string-array name="emoji_task_33_options"><item>call</item><item>phone</item><item>conversation</item><item>chat</item></string-array>
+    <string-array name="emoji_task_34_options"><item>salad</item><item>drink</item><item>lunch</item><item>food</item></string-array>
+    <string-array name="emoji_task_35_options"><item>bee</item><item>flower</item><item>hive</item><item>honey</item></string-array>
+    <string-array name="emoji_task_36_options"><item>lightning</item><item>idea</item><item>light bulb</item><item>insight</item></string-array>
+    <string-array name="emoji_task_37_options"><item>gym</item><item>weights</item><item>muscles</item><item>workout</item></string-array>
+    <string-array name="emoji_task_38_options"><item>cake</item><item>party</item><item>balloon</item><item>birthday</item></string-array>
+    <string-array name="emoji_task_39_options"><item>summer</item><item>sunflower</item><item>bee</item><item>sun</item></string-array>
+    <string-array name="emoji_task_40_options"><item>leaves</item><item>autumn</item><item>turkey</item><item>harvest</item></string-array>
+    <string-array name="emoji_task_41_options"><item>winter</item><item>snow</item><item>skiing</item><item>cold</item></string-array>
+    <string-array name="emoji_task_42_options"><item>frog</item><item>grass</item><item>swamp</item><item>pond</item></string-array>
+    <string-array name="emoji_task_43_options"><item>fox</item><item>grapes</item><item>forest</item><item>fable</item></string-array>
+    <string-array name="emoji_task_44_options"><item>whale</item><item>ocean</item><item>wave</item><item>sea</item></string-array>
+    <string-array name="emoji_task_45_options"><item>lion</item><item>crown</item><item>king</item><item>savanna</item></string-array>
+    <string-array name="emoji_task_46_options"><item>elephant</item><item>palm</item><item>Africa</item><item>trunk</item></string-array>
+    <string-array name="emoji_task_47_options"><item>penguin</item><item>snow</item><item>Antarctica</item><item>bird</item></string-array>
+    <string-array name="emoji_task_48_options"><item>owl</item><item>moon</item><item>night</item><item>wisdom</item></string-array>
+    <string-array name="emoji_task_49_options"><item>apple</item><item>book</item><item>teacher</item><item>school</item></string-array>
+    <string-array name="emoji_task_50_options"><item>science</item><item>experiment</item><item>lab</item><item>test tube</item></string-array>
+    <string-array name="emoji_task_51_options"><item>pen</item><item>writing</item><item>notes</item><item>diary</item></string-array>
+    <string-array name="emoji_task_52_options"><item>map</item><item>compass</item><item>navigation</item><item>path</item></string-array>
+    <string-array name="emoji_task_53_options"><item>vase</item><item>museum</item><item>antiquity</item><item>history</item></string-array>
+    <string-array name="emoji_task_54_options"><item>amusement park</item><item>carousel</item><item>roller coaster</item><item>ride</item></string-array>
+    <string-array name="emoji_task_55_options"><item>popcorn</item><item>TV series</item><item>television</item><item>movie</item></string-array>
+    <string-array name="emoji_task_56_options"><item>podcast</item><item>headphones</item><item>music</item><item>audio</item></string-array>
+    <string-array name="emoji_task_57_options"><item>phone</item><item>messenger</item><item>message</item><item>chat</item></string-array>
+    <string-array name="emoji_task_58_options"><item>work</item><item>computer</item><item>keyboard</item><item>office</item></string-array>
+    <string-array name="emoji_task_59_options"><item>sofa</item><item>relaxation</item><item>television</item><item>home</item></string-array>
+    <string-array name="emoji_task_60_options"><item>bathroom</item><item>shower</item><item>bath</item><item>hygiene</item></string-array>
+    <string-array name="emoji_task_61_options"><item>bed</item><item>sleep</item><item>rest</item><item>night</item></string-array>
+    <string-array name="emoji_task_62_options"><item>morning</item><item>eggs</item><item>coffee</item><item>breakfast</item></string-array>
+    <string-array name="emoji_task_63_options"><item>night</item><item>midnight</item><item>owl</item><item>darkness</item></string-array>
+    <string-array name="emoji_task_64_options"><item>lunch</item><item>sandwich</item><item>apple</item><item>snack</item></string-array>
+    <string-array name="emoji_task_65_options"><item>plate</item><item>dinner</item><item>candle</item><item>restaurant</item></string-array>
+    <string-array name="emoji_task_66_options"><item>surprise</item><item>gift</item><item>celebration</item><item>joy</item></string-array>
+    <string-array name="emoji_task_67_options"><item>ring</item><item>wedding</item><item>church</item><item>marriage</item></string-array>
+    <string-array name="emoji_task_68_options"><item>graduation</item><item>cap</item><item>celebration</item><item>university</item></string-array>
+    <string-array name="emoji_task_69_options"><item>hospital</item><item>medicine</item><item>doctor</item><item>treatment</item></string-array>
+    <string-array name="emoji_task_70_options"><item>ambulance</item><item>car</item><item>siren</item><item>help</item></string-array>
+    <string-array name="emoji_task_71_options"><item>truck</item><item>firefighters</item><item>fire</item><item>rescue</item></string-array>
+    <string-array name="emoji_task_72_options"><item>police</item><item>officer</item><item>car</item><item>law</item></string-array>
+    <string-array name="emoji_task_73_options"><item>astronaut</item><item>space</item><item>UFO</item><item>rocket</item></string-array>
+    <string-array name="emoji_task_74_options"><item>chefs</item><item>kitchen</item><item>food</item><item>restaurant</item></string-array>
+    <string-array name="emoji_task_75_options"><item>film</item><item>director</item><item>camera</item><item>shooting</item></string-array>
+    <string-array name="emoji_task_76_options"><item>news</item><item>newspaper</item><item>phone</item><item>information</item></string-array>
+    <string-array name="emoji_task_77_options"><item>lock</item><item>key</item><item>security</item><item>door</item></string-array>
+    <string-array name="emoji_task_78_options"><item>alarm</item><item>clock</item><item>bell</item><item>wake up</item></string-array>
+    <string-array name="emoji_task_79_options"><item>teddy</item><item>nursery</item><item>bed</item><item>child</item></string-array>
+    <string-array name="emoji_task_80_options"><item>rainbow</item><item>sun</item><item>sky</item><item>weather</item></string-array>
+    <string-array name="emoji_task_81_options"><item>tornado</item><item>hurricane</item><item>house</item><item>storm</item></string-array>
+    <string-array name="emoji_task_82_options"><item>volcano</item><item>lava</item><item>fire</item><item>eruption</item></string-array>
+    <string-array name="emoji_task_83_options"><item>peak</item><item>mountains</item><item>rock</item><item>climbing</item></string-array>
+    <string-array name="emoji_task_84_options"><item>desert</item><item>camel</item><item>sand</item><item>oasis</item></string-array>
+    <string-array name="emoji_task_85_options"><item>octopus</item><item>sea</item><item>squid</item><item>ocean</item></string-array>
+    <string-array name="emoji_task_86_options"><item>aquarium</item><item>fish</item><item>goldfish</item><item>tank</item></string-array>
+    <string-array name="emoji_task_87_options"><item>crab</item><item>beach</item><item>sea</item><item>sand</item></string-array>
+    <string-array name="emoji_task_88_options"><item>lobster</item><item>plate</item><item>seafood</item><item>restaurant</item></string-array>
+    <string-array name="emoji_task_89_options"><item>fish</item><item>sushi</item><item>chopsticks</item><item>Japan</item></string-array>
+    <string-array name="emoji_task_90_options"><item>noodles</item><item>box</item><item>food</item><item>Asia</item></string-array>
+    <string-array name="emoji_task_91_options"><item>dumplings</item><item>pierogi</item><item>soup</item><item>food</item></string-array>
+    <string-array name="emoji_task_92_options"><item>dessert</item><item>cake</item><item>pudding</item><item>sweets</item></string-array>
+    <string-array name="emoji_task_93_options"><item>cone</item><item>ice cream</item><item>sun</item><item>summer</item></string-array>
+    <string-array name="emoji_task_94_options"><item>coffee break</item><item>donut</item><item>coffee</item><item>break</item></string-array>
+    <string-array name="emoji_task_95_options"><item>croissant</item><item>pastry</item><item>butter</item><item>breakfast</item></string-array>
+    <string-array name="emoji_task_96_options"><item>wine</item><item>grapes</item><item>glass</item><item>restaurant</item></string-array>
+    <string-array name="emoji_task_97_options"><item>beer</item><item>drinks</item><item>glass</item><item>bar</item></string-array>
+    <string-array name="emoji_task_98_options"><item>tea</item><item>boba</item><item>cup</item><item>drink</item></string-array>
+    <string-array name="emoji_task_99_options"><item>dice</item><item>board game</item><item>cards</item><item>game</item></string-array>
+    <string-array name="emoji_task_100_options"><item>puzzle</item><item>jigsaw</item><item>box</item><item>pieces</item></string-array>
+    <string name="emoji_task_progress">Tâche %1$d sur %2$d</string>
+    <string name="button_next">Suivant</string>
+    <string name="button_result">Résultat</string>
+    <string name="result_title">Résultat</string>
+    <string name="result_score">%1$d / %2$d</string>
+    <string name="button_play_again">Rejouer</string>
+    <string name="button_home">Accueil</string>
+    <string name="find_difference_round">Manche %1$d/%2$d</string>
+    <string name="find_difference_wrong">Faux</string>
+    <string name="button_play_again_find_difference">Rejouer</string>
+    <string name="quiz_choose_category">Choisis une catégorie</string>
+    <string name="quiz_question_progress">Question %1$d sur %2$d</string>
+    <string name="quiz_result_title">Résultat — %1$s</string>
+    <string name="quiz_result_title_short">Résultat</string>
+    <string name="quiz_errors_label">Erreurs :</string>
+    <string name="quiz_correct_answer">Bonne réponse : %1$s</string>
+    <string name="quiz_you_selected">Tu as choisi : %1$s</string>
+    <string name="quiz_category_school">Questions scolaires</string>
+    <string name="quiz_category_games">Jeux</string>
+</resources>

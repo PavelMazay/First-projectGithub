@@ -1,9 +1,12 @@
 package com.minigames.ui.navigation
 
+import android.app.Application
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.getValue
+import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.Modifier
+import androidx.lifecycle.ViewModelProvider
 import androidx.lifecycle.viewmodel.compose.viewModel
 import androidx.navigation.NavHostController
 import androidx.navigation.compose.NavHost
@@ -45,10 +48,14 @@ fun MiniGamesNavGraph(
             )
         }
         composable(Routes.QUIZ) {
-            val viewModel: QuizViewModel = viewModel()
+            val app = LocalContext.current.applicationContext as Application
+            val viewModel: QuizViewModel = viewModel(
+                factory = ViewModelProvider.AndroidViewModelFactory.getInstance(app)
+            )
             val state by viewModel.state.collectAsState()
             QuizScreen(
                 state = state,
+                onCategorySelected = viewModel::onCategorySelected,
                 onAnswerSelected = viewModel::onAnswerSelected,
                 onNextQuestion = viewModel::onNextQuestion,
                 onPlayAgain = viewModel::playAgain,
@@ -57,7 +64,10 @@ fun MiniGamesNavGraph(
             )
         }
         composable(Routes.EMOJI_GUESS) {
-            val viewModel: EmojiGuessViewModel = viewModel()
+            val app = LocalContext.current.applicationContext as Application
+            val viewModel: EmojiGuessViewModel = viewModel(
+                factory = ViewModelProvider.AndroidViewModelFactory.getInstance(app)
+            )
             val state by viewModel.state.collectAsState()
             EmojiGuessScreen(
                 state = state,

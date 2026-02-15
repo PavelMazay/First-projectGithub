@@ -1,0 +1,20 @@
+Which game has the character Mario?	Sonic	Super Mario	Zelda	Pokémon	1
+How many pieces does each player have at the start of a chess game?	16	12	20	18	0
+What color are the pieces in Monopoly?	Red	Green	Various	Blue	2
+How many dice in Yahtzee?	4	5	6	7	1
+How many cards are dealt to each in "Durak"?	6	7	8	9	0
+Which character lives in the pine forest with a donkey?	Winnie-the-Pooh	Piglet	Eeyore	Rabbit	0
+How many players on a football team on the field?	10	11	12	9	1
+Which character chases ghosts in the arcade?	Pac-Man	Donkey Kong	Mario	Sonic	0
+How many squares on a chessboard?	64	81	49	100	0
+In which game do you shoot ducks?	Tetris	Duck Hunt	Mario	Zelda	1
+How many players on a basketball team on court?	4	5	6	7	1
+Which game has "jail" and "start"?	Checkers	Monopoly	Lotto	Scrabble	1
+Which sport is called "the king of sports"?	Basketball	Football	Hockey	Tennis	1
+Which game has creepers?	Terraria	Minecraft	Roblox	Fortnite	1
+How many points for a goal in football?	1	2	3	Depends	0
+In which game do you build with blocks and survive?	Roblox	Minecraft	Terraria	Fortnite	1
+Which sport is on ice with a puck?	Figure skating	Hockey	Curling	Speed skating	1
+In which game do you catch Pokémon?	Digimon	Pokémon	Yokai	Monster	1
+What genre is Tetris?	Racing	Puzzle	Shooter	Strategy	1
+Which game has Steve and Alex?	Roblox	Minecraft	Terraria	Fortnite	1

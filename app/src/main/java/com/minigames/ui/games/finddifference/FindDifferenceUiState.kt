@@ -7,7 +7,7 @@ data class FindDifferenceUiState(
     val score: Int = 0,
     val items: List<CellItem> = emptyList(),
     val differentIndex: Int = -1,
-    val message: String? = null
+    val showWrongMessage: Boolean = false
 ) {
     enum class Phase {
         PLAYING,

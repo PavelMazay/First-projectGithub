@@ -1,5 +1,6 @@
 package com.minigames.ui.games.quiz
 
+import com.minigames.domain.model.QuizCategory
 import com.minigames.domain.model.QuizQuestion
 
 /**
@@ -17,7 +18,8 @@ data class QuizAnswerRecord(
 }
 
 data class QuizUiState(
-    val phase: QuizPhase = QuizPhase.PLAYING,
+    val phase: QuizPhase = QuizPhase.CATEGORY_SELECTION,
+    val selectedCategory: QuizCategory? = null,
     val questions: List<QuizQuestion> = emptyList(),
     val currentIndex: Int = 0,
     val score: Int = 0,
@@ -26,6 +28,7 @@ data class QuizUiState(
     val answerHistory: List<QuizAnswerRecord> = emptyList()
 ) {
     enum class QuizPhase {
+        CATEGORY_SELECTION,
         PLAYING,
         RESULT
     }

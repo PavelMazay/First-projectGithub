@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string-array name="quiz_school">
+    <item>Столица России?\tМосква\tСанкт-Петербург\tКазань\tНовосибирск\t0</item>
+    <item>Сколько планет в Солнечной системе?\t7\t8\t9\t10\t1</item>
+  </string-array>
+  <string-array name="quiz_games">
+    <item>В какой игре есть персонаж Марио?\tSonic\tSuper Mario\tZelda\tPokémon\t1</item>
+    <item>Сколько фигур у каждого игрока в начале шахматной партии?\t16\t12\t20\t18\t0</item>
+  </string-array>
+</resources>

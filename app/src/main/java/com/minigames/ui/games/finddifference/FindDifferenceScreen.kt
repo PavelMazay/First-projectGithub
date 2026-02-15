@@ -21,7 +21,11 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.input.pointer.pointerInput
+import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
+import android.app.Activity
+import com.minigames.R
 import com.minigames.ads.loadAndShowInterstitial
 
 @Composable
@@ -32,6 +36,7 @@ fun FindDifferenceScreen(
     onHome: () -> Unit,
     onBack: () -> Unit
 ) {
+    val activity = LocalContext.current
     when (state.phase) {
         FindDifferenceUiState.Phase.PLAYING -> FindDifferencePlayContent(
             state = state,
@@ -41,8 +46,9 @@ fun FindDifferenceScreen(
         FindDifferenceUiState.Phase.RESULT -> FindDifferenceResultContent(
             score = state.score,
             totalRounds = state.totalRounds,
-            onPlayAgain = { loadAndShowInterstitial(onPlayAgain) },
-            onHome = { loadAndShowInterstitial(onHome) }
+            activity = activity as Activity?,
+            onPlayAgain = onPlayAgain,
+            onHome = onHome
         )
     }
 }
@@ -64,18 +70,18 @@ private fun FindDifferencePlayContent(
             verticalAlignment = Alignment.CenterVertically
         ) {
             IconButton(onClick = onBack) {
-                Text("←", style = MaterialTheme.typography.titleLarge)
+                Text(stringResource(R.string.back), style = MaterialTheme.typography.titleLarge)
             }
             Text(
-                text = "Раунд ${state.currentRound}/${state.totalRounds}",
+                text = stringResource(R.string.find_difference_round, state.currentRound, state.totalRounds),
                 style = MaterialTheme.typography.titleMedium,
                 color = MaterialTheme.colorScheme.onSurface
             )
             Box(modifier = Modifier.size(48.dp))
         }
-        state.message?.let { msg ->
+        if (state.showWrongMessage) {
             Text(
-                text = msg,
+                text = stringResource(R.string.find_difference_wrong),
                 style = MaterialTheme.typography.bodyLarge,
                 color = MaterialTheme.colorScheme.error,
                 modifier = Modifier.padding(vertical = 8.dp)
@@ -116,6 +122,7 @@ private fun FindDifferencePlayContent(
 private fun FindDifferenceResultContent(
     score: Int,
     totalRounds: Int,
+    activity: Activity?,
     onPlayAgain: () -> Unit,
     onHome: () -> Unit
 ) {
@@ -127,27 +134,27 @@ private fun FindDifferenceResultContent(
         verticalArrangement = Arrangement.Center
     ) {
         Text(
-            text = "Результат",
+            text = stringResource(R.string.result_title),
             style = MaterialTheme.typography.headlineMedium,
             color = MaterialTheme.colorScheme.primary
         )
         Text(
-            text = "$score / $totalRounds",
+            text = stringResource(R.string.result_score, score, totalRounds),
             style = MaterialTheme.typography.displaySmall,
             color = MaterialTheme.colorScheme.onSurface,
             modifier = Modifier.padding(vertical = 24.dp)
         )
         Button(
-            onClick = { loadAndShowInterstitial(onPlayAgain) },
+            onClick = { loadAndShowInterstitial(activity, onPlayAgain) },
             modifier = Modifier.padding(8.dp)
         ) {
-            Text("Играть снова")
+            Text(stringResource(R.string.button_play_again_find_difference))
         }
         Button(
-            onClick = { loadAndShowInterstitial(onHome) },
+            onClick = { loadAndShowInterstitial(activity, onHome) },
             modifier = Modifier.padding(8.dp)
         ) {
-            Text("На главную")
+            Text(stringResource(R.string.button_home))
         }
     }
 }

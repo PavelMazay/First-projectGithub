@@ -33,7 +33,7 @@ class FindDifferenceViewModel : ViewModel() {
             _state.update {
                 it.copy(
                     score = it.score + 1,
-                    message = null
+                    showWrongMessage = false
                 )
             }
             if (_state.value.currentRound >= TOTAL_ROUNDS) {
@@ -42,7 +42,7 @@ class FindDifferenceViewModel : ViewModel() {
                 nextRound()
             }
         } else {
-            _state.update { it.copy(message = "Неверно") }
+            _state.update { it.copy(showWrongMessage = true) }
         }
     }
 
@@ -68,7 +68,7 @@ class FindDifferenceViewModel : ViewModel() {
                 phase = FindDifferenceUiState.Phase.PLAYING,
                 items = items,
                 differentIndex = differentIndex,
-                message = null
+                showWrongMessage = false
             )
         }
     }
@@ -83,7 +83,7 @@ class FindDifferenceViewModel : ViewModel() {
             it.copy(
                 phase = FindDifferenceUiState.Phase.RESULT,
                 items = emptyList(),
-                message = null
+                showWrongMessage = false
             )
         }
     }

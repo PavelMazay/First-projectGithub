@@ -1,21 +1,23 @@
 package com.minigames.ui.games.quiz
 
-import androidx.lifecycle.ViewModel
+import android.app.Application
+import androidx.lifecycle.AndroidViewModel
 import com.minigames.data.quiz.QuizDataSource
+import com.minigames.domain.model.QuizCategory
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.coroutines.flow.update
 
-private const val QUESTIONS_COUNT = 5
+private const val QUESTIONS_COUNT = 15
 
-class QuizViewModel : ViewModel() {
+class QuizViewModel(application: Application) : AndroidViewModel(application) {
 
-    private val _state = MutableStateFlow(QuizUiState())
+    private val _state = MutableStateFlow(QuizUiState(phase = QuizUiState.QuizPhase.CATEGORY_SELECTION))
     val state: StateFlow<QuizUiState> = _state.asStateFlow()
 
-    init {
-        startQuiz()
+    fun onCategorySelected(category: QuizCategory) {
+        startQuiz(category)
     }
 
     fun onAnswerSelected(index: Int) {
@@ -57,13 +59,14 @@ class QuizViewModel : ViewModel() {
     }
 
     fun playAgain() {
-        startQuiz()
+        _state.value = QuizUiState(phase = QuizUiState.QuizPhase.CATEGORY_SELECTION)
     }
 
-    private fun startQuiz() {
-        val questions = QuizDataSource.getQuestions(QUESTIONS_COUNT)
+    private fun startQuiz(category: QuizCategory) {
+        val questions = QuizDataSource.getQuestions(getApplication(), category, QUESTIONS_COUNT)
         _state.value = QuizUiState(
             phase = QuizUiState.QuizPhase.PLAYING,
+            selectedCategory = category,
             questions = questions,
             currentIndex = 0,
             score = 0,

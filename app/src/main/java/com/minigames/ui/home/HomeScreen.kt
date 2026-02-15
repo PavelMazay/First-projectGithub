@@ -27,7 +27,9 @@ import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.input.pointer.pointerInput
+import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
+import com.minigames.R
 
 @Composable
 fun HomeScreen(
@@ -40,7 +42,7 @@ fun HomeScreen(
             .padding(16.dp)
     ) {
         Text(
-            text = "Мини-игры",
+            text = stringResource(R.string.home_title),
             style = MaterialTheme.typography.headlineLarge,
             color = MaterialTheme.colorScheme.primary,
             modifier = Modifier.padding(vertical = 24.dp)
@@ -51,8 +53,8 @@ fun HomeScreen(
         ) {
             items(state.games, key = { it.id }) { game ->
                 GameCard(
-                    title = game.title,
-                    description = game.description,
+                    title = stringResource(game.titleResId),
+                    description = stringResource(game.descriptionResId),
                     icon = when (game.id) {
                         "find_difference" -> Icons.Default.Search
                         "quiz" -> Icons.Default.Help
@@ -70,7 +72,7 @@ fun HomeScreen(
             contentAlignment = Alignment.Center
         ) {
             Text(
-                text = "Место под баннер Яндекс.Рекламы",
+                text = stringResource(R.string.banner_placeholder),
                 style = MaterialTheme.typography.bodySmall,
                 color = MaterialTheme.colorScheme.onSurfaceVariant
             )

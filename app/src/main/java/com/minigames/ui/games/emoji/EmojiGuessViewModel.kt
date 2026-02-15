@@ -1,6 +1,7 @@
 package com.minigames.ui.games.emoji
 
-import androidx.lifecycle.ViewModel
+import android.app.Application
+import androidx.lifecycle.AndroidViewModel
 import com.minigames.data.emoji.EmojiDataSource
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
@@ -9,7 +10,7 @@ import kotlinx.coroutines.flow.update
 
 private const val TASKS_COUNT = 5
 
-class EmojiGuessViewModel : ViewModel() {
+class EmojiGuessViewModel(application: Application) : AndroidViewModel(application) {
 
     private val _state = MutableStateFlow(EmojiGuessUiState())
     val state: StateFlow<EmojiGuessUiState> = _state.asStateFlow()
@@ -51,7 +52,7 @@ class EmojiGuessViewModel : ViewModel() {
     }
 
     private fun startGame() {
-        val tasks = EmojiDataSource.getTasks(TASKS_COUNT)
+        val tasks = EmojiDataSource.getTasks(getApplication(), TASKS_COUNT)
         _state.value = EmojiGuessUiState(
             phase = EmojiGuessUiState.EmojiPhase.PLAYING,
             tasks = tasks,

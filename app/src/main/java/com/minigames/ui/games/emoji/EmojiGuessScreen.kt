@@ -13,8 +13,12 @@ import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.style.TextAlign
+import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.unit.dp
+import android.app.Activity
+import com.minigames.R
 import com.minigames.ads.loadAndShowInterstitial
 
 @Composable
@@ -26,6 +30,7 @@ fun EmojiGuessScreen(
     onHome: () -> Unit,
     onBack: () -> Unit
 ) {
+    val activity = LocalContext.current as? Activity
     when (state.phase) {
         EmojiGuessUiState.EmojiPhase.PLAYING -> EmojiPlayContent(
             state = state,
@@ -36,8 +41,9 @@ fun EmojiGuessScreen(
         EmojiGuessUiState.EmojiPhase.RESULT -> EmojiResultContent(
             score = state.score,
             total = state.tasks.size,
-            onPlayAgain = { loadAndShowInterstitial(onPlayAgain) },
-            onHome = { loadAndShowInterstitial(onHome) }
+            activity = activity,
+            onPlayAgain = onPlayAgain,
+            onHome = onHome
         )
     }
 }
@@ -57,11 +63,11 @@ private fun EmojiPlayContent(
             .padding(16.dp)
     ) {
         IconButton(onClick = onBack) {
-            Text("←", style = MaterialTheme.typography.titleLarge)
+            Text(stringResource(R.string.back), style = MaterialTheme.typography.titleLarge)
         }
         if (task != null) {
             Text(
-                text = "Задание ${state.currentIndex + 1} из ${state.tasks.size}",
+                text = stringResource(R.string.emoji_task_progress, state.currentIndex + 1, state.tasks.size),
                 style = MaterialTheme.typography.titleSmall,
                 color = MaterialTheme.colorScheme.onSurfaceVariant,
                 modifier = Modifier.padding(bottom = 16.dp)
@@ -95,8 +101,8 @@ private fun EmojiPlayContent(
                         .padding(top = 24.dp)
                 ) {
                     Text(
-                        if (state.currentIndex + 1 >= state.tasks.size) "Результат"
-                        else "Далее"
+                        if (state.currentIndex + 1 >= state.tasks.size) stringResource(R.string.button_result)
+                        else stringResource(R.string.button_next)
                     )
                 }
             }
@@ -108,6 +114,7 @@ private fun EmojiPlayContent(
 private fun EmojiResultContent(
     score: Int,
     total: Int,
+    activity: Activity?,
     onPlayAgain: () -> Unit,
     onHome: () -> Unit
 ) {
@@ -119,21 +126,21 @@ private fun EmojiResultContent(
         verticalArrangement = Arrangement.Center
     ) {
         Text(
-            text = "Результат",
+            text = stringResource(R.string.result_title),
             style = MaterialTheme.typography.headlineMedium,
             color = MaterialTheme.colorScheme.primary
         )
         Text(
-            text = "$score / $total",
+            text = stringResource(R.string.result_score, score, total),
             style = MaterialTheme.typography.displaySmall,
             color = MaterialTheme.colorScheme.onSurface,
             modifier = Modifier.padding(vertical = 24.dp)
         )
-        Button(onClick = onPlayAgain, modifier = Modifier.padding(8.dp)) {
-            Text("Ещё раз")
+        Button(onClick = { loadAndShowInterstitial(activity, onPlayAgain) }, modifier = Modifier.padding(8.dp)) {
+            Text(stringResource(R.string.button_play_again))
         }
-        Button(onClick = onHome, modifier = Modifier.padding(8.dp)) {
-            Text("На главную")
+        Button(onClick = { loadAndShowInterstitial(activity, onHome) }, modifier = Modifier.padding(8.dp)) {
+            Text(stringResource(R.string.button_home))
         }
     }
 }
